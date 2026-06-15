@@ -1,0 +1,17 @@
+{% extends 'accounts/base.html' %}
+
+{% block title %}Logged Out{% endblock %}
+
+{% block content %}
+<div class="form-card">
+    <h2>You've Been Logged Out</h2>
+
+    <div class="info-box" style="text-align: center;">
+        <div style="font-size: 48px; color: #28a745; margin-bottom: 10px;">✓</div>
+        <p>Your session has been ended successfully and your JWT token has been cleared.</p>
+    </div>
+
+    <a href="{% url 'login' %}" class="btn">Login Again</a>
+    <p class="link-text">Don't have an account? <a href="{% url 'register' %}">Register here</a></p>
+</div>
+{% endblock %}

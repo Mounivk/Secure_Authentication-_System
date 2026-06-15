@@ -1,0 +1,22 @@
+{% extends 'accounts/base.html' %}
+
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+<div class="form-card dashboard">
+    <h2>Welcome, {{ user.username }}!</h2>
+
+    <div class="info-box">
+        <p><strong>Email:</strong> {{ user.email }}</p>
+        <p><strong>User ID:</strong> {{ user.id }}</p>
+        <p><strong>Token Expires:</strong> {{ token_expiry }}</p>
+    </div>
+
+    <div class="token-box">
+        <strong>Your JWT Token:</strong>
+        <textarea readonly rows="4">{{ token }}</textarea>
+    </div>
+
+    <a href="{% url 'logout' %}" class="btn btn-danger">Logout</a>
+</div>
+{% endblock %}
